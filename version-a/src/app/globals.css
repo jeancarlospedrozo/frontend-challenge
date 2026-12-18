@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  /* Identità Giunti Psychometrics */
+  --color-primary: #1b4f8a;
+  --color-primary-600: #174477;
+  --color-primary-50: #e8f0fa;
+  --color-ink: #0f2d52;
+  --color-ink-muted: #4a5f7a;
+  --color-accent: #0ea5e9;
+  /* Variante scura dell'accento per testo su sfondo chiaro (contrasto AA) */
+  --color-accent-strong: #0369a1;
+  --color-surface: #eff6ff;
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card:
+    0 1px 2px rgb(15 45 82 / 0.06), 0 4px 16px -4px rgb(15 45 82 / 0.08);
+  --shadow-card-hover:
+    0 2px 4px rgb(15 45 82 / 0.06), 0 20px 40px -12px rgb(15 45 82 / 0.22);
+
+  --animate-fade-up: fade-up 0.5s ease-out both;
+  --animate-pop: pop 0.3s ease-out;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes pop {
+    0% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.35);
+    }
+    100% {
+      transform: scale(1);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply bg-surface text-ink antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent-strong;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: none;
+  }
+}
