@@ -1,0 +1,237 @@
+import { Product } from "../types/product";
+
+const unsplash = (id: string) =>
+  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=800&q=70`;
+
+/**
+ * Catalogo dimostrativo. Tutti i nomi, gli autori e i prezzi sono fittizi.
+ */
+export const products: readonly Product[] = [
+  {
+    kind: "test",
+    id: "p-001",
+    slug: "batteria-valutazione-memoria-attenzione",
+    name: "BVMA – Batteria di Valutazione di Memoria e Attenzione",
+    category: "clinica",
+    format: "Cartaceo",
+    author: "Elena Marchetti, Paolo Ruggeri",
+    ageRange: { min: 16, max: 90 },
+    level: "C",
+    description:
+      "Kit completo per lo screening neuropsicologico di memoria e attenzione nell'adulto.",
+    image: {
+      src: unsplash("photo-1559757148-5c350d0d3c56"),
+      alt: "Modello anatomico di cervello su sfondo chiaro",
+    },
+    price: 1250,
+    salePrice: 1062.5,
+    isNew: true,
+  },
+  {
+    kind: "test",
+    id: "p-002",
+    slug: "inventario-tratti-personalita-clinica",
+    name: "ITPC – Inventario dei Tratti di Personalità Clinica",
+    category: "clinica",
+    format: "Digitale",
+    author: "Giulia Ferraro",
+    ageRange: { min: 18 },
+    level: "C",
+    description:
+      "Questionario self-report con scoring automatico e profilo interpretativo online.",
+    image: {
+      src: unsplash("photo-1573497019940-1c28c88b4f3e"),
+      alt: "Psicologa durante un colloquio con un paziente",
+    },
+    price: 480,
+    salePrice: 408,
+  },
+  {
+    kind: "test",
+    id: "p-003",
+    slug: "scala-umore-ansia-breve",
+    name: "SUAB – Scala breve di Umore e Ansia",
+    category: "clinica",
+    format: "Digitale",
+    author: "Marco Bellini",
+    ageRange: { min: 14, max: 75 },
+    level: "B",
+    description:
+      "Strumento rapido per il monitoraggio di sintomi ansiosi e depressivi nel tempo.",
+    image: {
+      src: unsplash("photo-1527689368864-3a821dbccc34"),
+      alt: "Persona che compila un questionario su tablet",
+    },
+    price: 195,
+  },
+  {
+    kind: "test",
+    id: "p-004",
+    slug: "prove-abilita-lettura-scrittura",
+    name: "PALS – Prove di Abilità di Lettura e Scrittura",
+    category: "scuola",
+    format: "Cartaceo",
+    author: "Chiara Fontana, Luca Neri",
+    ageRange: { min: 6, max: 11 },
+    level: "B",
+    description:
+      "Batteria per l'individuazione precoce delle difficoltà di apprendimento nella scuola primaria.",
+    image: {
+      src: unsplash("photo-1503676260728-1c00da094a0b"),
+      alt: "Bambini che leggono insieme in classe",
+    },
+    price: 320,
+    salePrice: 272,
+  },
+  {
+    kind: "test",
+    id: "p-005",
+    slug: "questionario-sviluppo-socio-emotivo",
+    name: "QSSE – Questionario di Sviluppo Socio-Emotivo",
+    category: "scuola",
+    format: "Digitale",
+    author: "Francesca Galli",
+    ageRange: { min: 3, max: 10 },
+    level: "B",
+    description:
+      "Versioni per genitori e insegnanti con report comparativo automatico.",
+    image: {
+      src: unsplash("photo-1588072432836-e10032774350"),
+      alt: "Insegnante che aiuta una bambina a disegnare",
+    },
+    price: 260,
+    isNew: true,
+  },
+  {
+    kind: "test",
+    id: "p-006",
+    slug: "matrici-ragionamento-visivo",
+    name: "MRV – Matrici di Ragionamento Visivo",
+    category: "scuola",
+    format: "Cartaceo",
+    author: "Andrea Colombo",
+    ageRange: { min: 8, max: 18 },
+    level: "B",
+    description:
+      "Misura del ragionamento non verbale, indipendente dalla lingua e dal contesto culturale.",
+    image: {
+      src: unsplash("photo-1434030216411-0b793f4b4173"),
+      alt: "Studente che svolge un esercizio su un quaderno",
+    },
+    price: 410,
+    salePrice: 348.5,
+  },
+  {
+    kind: "test",
+    id: "p-007",
+    slug: "profilo-competenze-trasversali",
+    name: "PCT – Profilo delle Competenze Trasversali",
+    category: "lavoro",
+    format: "Digitale",
+    author: "Silvia Mancini",
+    ageRange: { min: 18 },
+    level: "A",
+    description:
+      "Assessment online di soft skill per selezione, sviluppo e mobilità interna.",
+    image: {
+      src: unsplash("photo-1552664730-d307ca884978"),
+      alt: "Team di lavoro riunito attorno a un tavolo",
+    },
+    price: 150,
+    salePrice: 120,
+  },
+  {
+    kind: "test",
+    id: "p-008",
+    slug: "indice-benessere-organizzativo",
+    name: "IBO – Indice di Benessere Organizzativo",
+    category: "lavoro",
+    format: "Digitale",
+    author: "Roberto Esposito, Anna Greco",
+    ageRange: { min: 18 },
+    level: "A",
+    description:
+      "Survey per la valutazione dello stress lavoro-correlato con dashboard aziendale.",
+    image: {
+      src: unsplash("photo-1600880292203-757bb62b4baf"),
+      alt: "Colleghi che collaborano in un ufficio luminoso",
+    },
+    price: 890,
+  },
+  {
+    kind: "course",
+    id: "p-009",
+    slug: "colloquio-di-selezione-basato-sulle-competenze",
+    name: "Il colloquio di selezione basato sulle competenze",
+    category: "lavoro",
+    format: "In presenza",
+    teacher: "Dott.ssa Valentina Ricci",
+    startDate: "2027-03-12",
+    durationHours: 16,
+    description:
+      "Due giornate a Firenze per progettare e condurre colloqui strutturati efficaci.",
+    image: {
+      src: unsplash("photo-1517048676732-d65bc937f952"),
+      alt: "Formatrice che presenta a un gruppo di professionisti",
+    },
+    price: 590,
+    salePrice: 490,
+  },
+  {
+    kind: "course",
+    id: "p-010",
+    slug: "valutazione-neuropsicologica-adulto",
+    name: "Valutazione neuropsicologica dell'adulto: dalla teoria al report",
+    category: "formazione",
+    format: "Corso online",
+    teacher: "Prof. Stefano Moretti",
+    startDate: "2027-02-04",
+    durationHours: 24,
+    description:
+      "Percorso con casi clinici, esercitazioni guidate e crediti ECM.",
+    image: {
+      src: unsplash("photo-1516321318423-f06f85e504b3"),
+      alt: "Persona che segue una lezione online sul portatile",
+    },
+    price: 420,
+    salePrice: 336,
+    isNew: true,
+  },
+  {
+    kind: "course",
+    id: "p-011",
+    slug: "dsa-dalla-diagnosi-al-piano-didattico",
+    name: "DSA: dalla diagnosi al piano didattico personalizzato",
+    category: "formazione",
+    format: "Corso online",
+    teacher: "Dott.ssa Martina Conti",
+    startDate: "2027-01-20",
+    durationHours: 12,
+    description:
+      "Strumenti pratici per psicologi e insegnanti che lavorano con studenti con DSA.",
+    image: {
+      src: unsplash("photo-1522202176988-66273c2fd55f"),
+      alt: "Gruppo di studenti che lavora insieme ai portatili",
+    },
+    price: 240,
+  },
+  {
+    kind: "course",
+    id: "p-012",
+    slug: "laboratorio-scoring-interpretazione",
+    name: "Laboratorio di scoring e interpretazione dei test",
+    category: "formazione",
+    format: "In presenza",
+    teacher: "Dott. Federico Romano",
+    startDate: "2027-04-08",
+    durationHours: 8,
+    description:
+      "Una giornata intensiva a Milano con esercitazioni su protocolli reali anonimizzati.",
+    image: {
+      src: unsplash("photo-1544027993-37dbfe43562a"),
+      alt: "Professionisti che prendono appunti durante un workshop",
+    },
+    price: 1450,
+    salePrice: 1250,
+  },
+];
