@@ -2,7 +2,6 @@ import {
   Category,
   CategoryFilter as CategoryFilterValue,
 } from "@/src/types/product";
-import React from "react";
 
 export interface CategoryFilterProps {
   categories: readonly Category[];
@@ -26,7 +25,7 @@ export function CategoryFilter({
     <div
       role="group"
       aria-label="Filtra per categoria"
-      className="-mx-4 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0 [scrollbar-width:none]"
+      className="-mx-4 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0 scrollbar-none"
     >
       <ul className="flex w-max gap-2 sm:w-auto sm:flex-wrap">
         {options.map((opt) => {

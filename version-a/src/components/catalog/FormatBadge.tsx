@@ -36,7 +36,7 @@ export default function FormatBadge({ format, className }: FormatBadgeProps) {
     <span
       className={`inline-flex items-center gap-1.5 rounded-full bg-white/95 py-1 pr-3 pl-1 text-xs font-bold shadow-sm ring-1 ring-black/5 backdrop-blur ${tone} ${className}`}
     >
-      <span className="grid size-5 place-items-center rounded-full bg-[var(--dot)] text-white">
+      <span className="grid size-5 place-items-center rounded-full bg-(--dot) text-white">
         <Icon width={12} height={12} strokeWidth={2.5} />
       </span>
       <span className="sr-only">Formato: </span>
