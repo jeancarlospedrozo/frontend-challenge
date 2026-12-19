@@ -5,6 +5,9 @@ import Header from "../components/layout/Header";
 import { CartProvider } from "../context/CartContext";
 import { Hero } from "../components/sections/Hero";
 import { TrustBar } from "../components/sections/TrustBar";
+import { products } from "../data/product";
+import { categories } from "../data/Categories";
+import { Catalog } from "../components/sections/Catalog";
 
 export default function Home() {
   return (
@@ -23,8 +26,8 @@ export default function Home() {
         <main id="contenuto">
           <Hero />
           <TrustBar />
-          {/* <Catalog products={products} categories={categories} />
-          <TrainingBanner />
+          <Catalog products={products} categories={categories} />
+          {/* <TrainingBanner />
           <Resources />
           <ContactForm /> */}
         </main>
