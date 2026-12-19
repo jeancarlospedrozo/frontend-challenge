@@ -1,14 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  /* Identità Giunti Psychometrics */
+  /* Giunti Psychometrics Identity */
   --color-primary: #1b4f8a;
   --color-primary-600: #174477;
   --color-primary-50: #e8f0fa;
   --color-ink: #0f2d52;
   --color-ink-muted: #4a5f7a;
   --color-accent: #0ea5e9;
-  /* Variante scura dell'accento per testo su sfondo chiaro (contrasto AA) */
+
+  /* Darker variant of the accent color for text on a light background (AA contrast) */
   --color-accent-strong: #0369a1;
   --color-surface: #eff6ff;
 

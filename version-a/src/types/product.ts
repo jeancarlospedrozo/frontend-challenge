@@ -21,9 +21,9 @@ interface BaseProduct {
   format: ProductFormat;
   description: string;
   image: { src: string; alt: string };
-  /** Prezzo di listino in euro (IVA inclusa). */
+  /** List price in euros. */
   price: number;
-  /** Prezzo scontato in euro; se assente non c'è promozione. */
+  /** Sale price in euros; if absent, there is no promotion. */
   salePrice?: number;
   isNew?: boolean;
 }
@@ -32,7 +32,7 @@ export interface TestProduct extends BaseProduct {
   kind: "test";
   author: string;
   ageRange: { min: number; max?: number };
-  /** Livello di qualifica richiesto per l'acquisto. */
+  /** Required qualification level for purchase. */
   level: "A" | "B" | "C";
 }
 

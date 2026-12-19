@@ -7,14 +7,14 @@ export interface DialogProps {
   onClose: () => void;
   labelledBy: string;
   children: ReactNode;
-  /** "center" per una modale, "right" per un pannello laterale. */
+  /** "center" for a modal, "right" for a side panel. */
   placement?: "center" | "right";
   className?: string;
 }
 
 /**
- * Wrapper accessibile attorno a <dialog> nativo: focus trap, Esc e inert del resto
- * della pagina sono gestiti dal browser tramite showModal().
+ * Accessible wrapper around native <dialog>: focus trap, Esc key support, and 'inert' applied to the rest of the page
+ * of the page are managed by the browser via showModal()
  */
 export function Dialog({
   open,

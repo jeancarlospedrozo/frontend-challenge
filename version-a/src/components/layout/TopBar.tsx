@@ -1,11 +1,11 @@
-import React from "react";
+import { TruckIcon } from "../ui/icons";
 
 export function TopBar() {
   return (
     <div className="bg-ink text-white">
       <div className="mx-auto flex max-w-7xl items-center justify-center gap-2 px-4 py-2 text-xs font-medium sm:justify-between sm:px-6 lg:px-8">
         <p className="flex items-center gap-2">
-          {/* <TruckIcon width={16} height={16} className="text-accent" /> */}
+          <TruckIcon width={16} height={16} className="text-accent" />
           Spedizione gratuita per ordini superiori a 50,00 €
         </p>
         <p className="hidden text-white/80 sm:block">

@@ -4,7 +4,7 @@ const unsplash = (id: string) =>
   `https://images.unsplash.com/${id}?auto=format&fit=crop&w=800&q=70`;
 
 /**
- * Catalogo dimostrativo. Tutti i nomi, gli autori e i prezzi sono fittizi.
+ * Demonstrative catalog.
  */
 export const products: readonly Product[] = [
   {

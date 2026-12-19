@@ -31,7 +31,7 @@ interface CartContextValue {
   setQuantity: (id: string, quantity: number) => void;
   remove: (id: string) => void;
   clear: () => void;
-  /** Ultimo prodotto aggiunto, per l'annuncio accessibile. */
+  /** Latest product added, for the accessible listing. */
   lastAdded: string | null;
 }
 
