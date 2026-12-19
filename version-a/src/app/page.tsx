@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { CatalogProvider } from "../context/CatalogContext";
 import { TopBar } from "../components/layout/TopBar";
 import Header from "../components/layout/Header";
@@ -11,6 +10,8 @@ import { Catalog } from "../components/sections/Catalog";
 import { TrainingBanner } from "../components/sections/TrainingBanner";
 import { Resources } from "../components/sections/Resources";
 import { ContactForm } from "../components/sections/ContactForm";
+import { Footer } from "../components/layout/Footer";
+import { CartDrawer } from "../components/cart/CartDrawer";
 
 export default function Home() {
   return (
@@ -34,8 +35,8 @@ export default function Home() {
           <Resources />
           <ContactForm />
         </main>
-        {/* <Footer />
-        <CartDrawer /> */}
+        <Footer />
+        <CartDrawer />
       </CatalogProvider>
     </CartProvider>
   );

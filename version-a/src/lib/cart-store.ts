@@ -39,9 +39,7 @@ function commit(next: readonly CartLine[]) {
   lines = next;
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-  } catch {
-    /* storage non disponibile: il carrello resta in memoria */
-  }
+  } catch {}
   listeners.forEach((l) => l());
 }
 

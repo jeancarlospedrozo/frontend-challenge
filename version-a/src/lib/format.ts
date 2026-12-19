@@ -8,7 +8,7 @@ const priceFormatter = new Intl.NumberFormat("it-IT", {
   useGrouping: "always",
 });
 
-/** Formatta un importo in euro secondo la convenzione italiana: 1.250,00 € */
+/** Format an amount in euros according to the Italian convention: €1,250.00 */
 export function formatPrice(amount: number): string {
   // Intl usa uno spazio non separabile prima del simbolo: lo normalizziamo.
   return priceFormatter.format(amount).replace(/\u00a0/g, " ");

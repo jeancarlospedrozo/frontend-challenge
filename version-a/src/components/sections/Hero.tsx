@@ -25,8 +25,6 @@ export function Hero() {
       aria-labelledby="hero-title"
       className="relative isolate overflow-hidden bg-linear-to-br from-primary via-[#163f70] to-ink text-white"
     >
-      {/* Decorazioni */}
-
       <div
         aria-hidden="true"
         className="absolute -top-32 -right-24 -z-10 size-112 rounded-full bg-accent/30 blur-3xl"
