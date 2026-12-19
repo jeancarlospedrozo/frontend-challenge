@@ -10,6 +10,7 @@ import { categories } from "../data/Categories";
 import { Catalog } from "../components/sections/Catalog";
 import { TrainingBanner } from "../components/sections/TrainingBanner";
 import { Resources } from "../components/sections/Resources";
+import { ContactForm } from "../components/sections/ContactForm";
 
 export default function Home() {
   return (
@@ -31,7 +32,7 @@ export default function Home() {
           <Catalog products={products} categories={categories} />
           <TrainingBanner />
           <Resources />
-          {/* <ContactForm /> */}
+          <ContactForm />
         </main>
         {/* <Footer />
         <CartDrawer /> */}
