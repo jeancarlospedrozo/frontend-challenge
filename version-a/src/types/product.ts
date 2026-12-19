@@ -1,5 +1,10 @@
 export type CategoryId = "clinica" | "scuola" | "lavoro" | "formazione";
 
+export interface Category {
+  id: CategoryId;
+  label: string;
+}
+
 export type CategoryFilter = CategoryId | "tutti";
 
 export type ProductFormat =
