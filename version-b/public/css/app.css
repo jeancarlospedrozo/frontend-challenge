@@ -666,12 +666,6 @@ dialog {
   position: absolute;
   z-index: -1;
 }
-.hero__decor--dots {
-  inset: 0;
-  opacity: 0.12;
-  background-image: radial-gradient(circle at 1px 1px, #fff 1px, transparent 0);
-  background-size: 28px 28px;
-}
 .hero__decor--glow-top {
   top: -8rem;
   right: -6rem;
