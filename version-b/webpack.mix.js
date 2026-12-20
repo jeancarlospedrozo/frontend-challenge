@@ -1,5 +1,8 @@
 const mix = require("laravel-mix");
 
+// Sin esto, en producción mix.version() busca las fuentes en /fonts (raíz del disco) y el build falla.
+mix.setPublicPath("public");
+
 mix.js("resources/js/app.js", "public/js")
     .stylus("resources/stylus/app.styl", "public/css")
     .options({ processCssUrls: true })
