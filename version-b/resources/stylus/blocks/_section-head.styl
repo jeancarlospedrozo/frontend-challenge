@@ -1,0 +1,21 @@
+.section-head
+  max-width: 42rem
+
+  &__eyebrow
+    eyebrow()
+    font-size: .875rem
+
+  &__title
+    margin-top: .5rem
+    font-size: 1.875rem
+    font-weight: 800
+    line-height: 1.2
+    letter-spacing: -.025em
+
+    &--lg
+      +mq($sm)
+        font-size: 2.25rem
+
+  &__lead
+    margin-top: .75rem
+    color: $ink-muted

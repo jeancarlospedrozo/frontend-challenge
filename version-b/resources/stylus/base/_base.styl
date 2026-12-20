@@ -1,0 +1,66 @@
+*, *::before, *::after
+  box-sizing: border-box
+
+*
+  margin: 0
+  padding: 0
+  border: 0 solid
+
+html
+  -webkit-text-size-adjust: 100%
+  scroll-behavior: smooth
+  scroll-padding-top: 6rem
+
+  &.is-locked
+    overflow: hidden
+
+body
+  min-height: 100vh
+  font-family: $font-sans
+  font-size: 1rem
+  line-height: 1.5
+  color: $ink
+  background: $surface
+  -webkit-font-smoothing: antialiased
+  -moz-osx-font-smoothing: grayscale
+
+img, svg
+  display: block
+  max-width: 100%
+
+img
+  height: auto
+
+ul, ol
+  list-style: none
+
+a
+  color: inherit
+  text-decoration: inherit
+
+button, input, textarea, select
+  font: inherit
+  color: inherit
+  background: none
+
+button
+  cursor: pointer
+
+h1, h2, h3, h4
+  font-size: inherit
+  font-weight: inherit
+  text-wrap: balance
+
+// "hidden" deve vincere sui display dei blocchi BEM (gestito da jQuery).
+[hidden]
+  display: none !important
+
+:focus-visible
+  outline: 2px solid $accent-strong
+  outline-offset: 2px
+
+::selection
+  background: rgba($accent, .25)
+
+dialog
+  color: inherit

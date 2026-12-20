@@ -1,0 +1,86 @@
+// Block: btn — varianti --primary | --secondary | --light | --outline-light, taglie --sm | --lg
+.btn
+  display: inline-flex
+  align-items: center
+  justify-content: center
+  gap: .5rem
+  height: 2.75rem
+  padding-inline: 1.25rem
+  border-radius: 9999px
+  font-size: .875rem
+  font-weight: 600
+  white-space: nowrap
+  transition: all .2s $ease
+
+  &:active
+    transform: scale(.98)
+
+  &:disabled
+    pointer-events: none
+    opacity: .5
+
+  &--sm
+    height: 2.25rem
+    padding-inline: .875rem
+    gap: .375rem
+
+  &--lg
+    height: 3.25rem
+    padding-inline: 1.75rem
+    font-size: 1rem
+
+  &--block
+    width: 100%
+
+  &--primary
+    background: $primary
+    color: $white
+    box-shadow: $shadow-sm
+
+    &:hover
+      background: $primary-600
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -2px rgba(0, 0, 0, .1)
+
+  &--secondary
+    background: $white
+    color: $primary
+    ring(rgba($primary, .25))
+
+    &:hover
+      background: $primary-50
+      ring(rgba($primary, .4))
+
+  &--light
+    background: $white
+    color: $ink
+    box-shadow: $shadow-sm
+
+    &:hover
+      background: $surface
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1)
+
+  &--outline-light
+    color: $white
+    ring(rgba($white, .4))
+
+    &:hover
+      background: rgba($white, .1)
+      ring(rgba($white, .7))
+
+  // Stato "Aggiunto" del pulsante carrello (gestito da jQuery)
+  &__state
+    display: inline-flex
+    align-items: center
+    gap: .5rem
+
+    &--done
+      display: none
+
+  &--added
+    background: $emerald-600 !important
+
+    .btn__state--idle
+      display: none
+
+    .btn__state--done
+      display: inline-flex

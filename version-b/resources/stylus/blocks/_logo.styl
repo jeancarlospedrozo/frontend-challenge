@@ -1,0 +1,39 @@
+.logo
+  display: inline-flex
+  align-items: center
+  gap: .625rem
+  border-radius: .5rem
+  color: $ink
+
+  &__mark
+    center-grid()
+    width: 2.25rem
+    height: 2.25rem
+    border-radius: .75rem
+    background: linear-gradient(to bottom right, $primary, $ink)
+    color: $white
+    box-shadow: $shadow-sm
+    transition: transform .2s $ease
+
+  &:hover &__mark
+    transform: rotate(-6deg)
+
+  &__text
+    display: flex
+    flex-direction: column
+    line-height: 1
+
+  &__name
+    font-size: 1.05rem
+    font-weight: 800
+    letter-spacing: -.025em
+
+  &__tagline
+    font-size: .68rem
+    font-weight: 600
+    letter-spacing: .18em
+    text-transform: uppercase
+    opacity: .8
+
+  &--light
+    color: $white

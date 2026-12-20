@@ -1,0 +1,48 @@
+.search
+  position: relative
+
+  &__icon
+    position: absolute
+    top: 50%
+    left: .875rem
+    transform: translateY(-50%)
+    color: $ink-muted
+    pointer-events: none
+
+  &__input
+    width: 100%
+    height: 2.75rem
+    padding-inline: 2.5rem
+    border: 1px solid $slate-200
+    border-radius: 9999px
+    background: rgba($surface, .7)
+    font-size: .875rem
+    color: $ink
+    transition: all .2s $ease
+
+    &::placeholder
+      color: rgba($ink-muted, .8)
+
+    &::-webkit-search-cancel-button
+      appearance: none
+
+    &:focus
+      outline: none
+      border-color: $primary
+      background: $white
+      box-shadow: 0 0 0 4px rgba($accent, .2)
+
+  &__clear
+    position: absolute
+    top: 50%
+    right: .5rem
+    transform: translateY(-50%)
+    center-grid()
+    width: 1.75rem
+    height: 1.75rem
+    border-radius: 9999px
+    color: $ink-muted
+
+    &:hover
+      background: rgba($slate-200, .7)
+      color: $ink

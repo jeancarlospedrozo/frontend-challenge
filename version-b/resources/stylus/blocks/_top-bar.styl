@@ -1,0 +1,38 @@
+.top-bar
+  background: $ink
+  color: $white
+
+  &__inner
+    display: flex
+    align-items: center
+    justify-content: center
+    gap: .5rem
+    padding-block: .5rem
+    font-size: .75rem
+    font-weight: 500
+
+    +mq($sm)
+      justify-content: space-between
+
+  &__item
+    display: flex
+    align-items: center
+    gap: .5rem
+
+    &--secondary
+      display: none
+      color: rgba($white, .8)
+
+      +mq($sm)
+        display: block
+
+  &__icon
+    color: $accent
+
+  &__link
+    font-weight: 600
+    color: $white
+    text-underline-offset: 2px
+
+    &:hover
+      text-decoration: underline

@@ -1,0 +1,69 @@
+// Block: price — gerarchia: listino barrato + sconto, prezzo finale grande, IVA
+.price
+  display: flex
+  flex-direction: column
+  white-space: nowrap
+
+  &__row
+    display: flex
+    align-items: center
+    gap: .5rem
+    font-size: .875rem
+
+  &__original
+    color: $ink-muted
+    text-decoration: line-through
+    text-decoration-color: rgba($ink-muted, .6)
+
+  &__discount
+    padding: .125rem .375rem
+    border-radius: .375rem
+    background: $rose-50
+    font-size: .75rem
+    font-weight: 700
+    color: $rose-700
+
+  &__label
+    font-size: .875rem
+    color: $ink-muted
+
+  &__final
+    font-size: 1.5rem
+    font-weight: 800
+    letter-spacing: -.025em
+    font-variant-numeric: tabular-nums
+    line-height: 1.33
+
+  &--lg &__final
+    font-size: 1.875rem
+    line-height: 1.2
+
+  &__vat
+    font-size: .7rem
+    color: $ink-muted
+
+// Block: meta — autore/docente, età, data, durata
+.meta
+  display: flex
+  flex-direction: column
+  gap: .375rem
+  font-size: .875rem
+  color: $ink-muted
+
+  &__item
+    display: flex
+    align-items: flex-start
+    gap: .5rem
+
+  &__group
+    display: flex
+    flex-wrap: wrap
+    gap: .375rem 1rem
+
+  &__icon
+    flex-shrink: 0
+    margin-top: .125rem
+    color: rgba($primary, .7)
+
+  &__value--clamp
+    line-clamp(1)

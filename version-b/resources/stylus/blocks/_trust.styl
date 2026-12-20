@@ -1,0 +1,42 @@
+.trust
+  position: relative
+  z-index: 10
+  margin-top: -2rem
+
+  &__list
+    display: grid
+    grid-template-columns: repeat(2, 1fr)
+    gap: 1px
+    overflow: hidden
+    border-radius: 1rem
+    background: rgba($slate-200, .7)
+    box-shadow: $shadow-card, 0 0 0 1px rgba(15, 23, 42, .05)
+
+    +mq($lg)
+      grid-template-columns: repeat(4, 1fr)
+
+  &__item
+    display: flex
+    align-items: center
+    gap: .75rem
+    padding: 1rem
+    background: $white
+
+    +mq($sm)
+      gap: 1rem
+      padding: 1.25rem
+
+  &__icon
+    +mq($sm)
+      width: 2.75rem
+      height: 2.75rem
+
+  &__title
+    display: block
+    font-size: .875rem
+    font-weight: 700
+
+  &__text
+    display: block
+    font-size: .75rem
+    color: $ink-muted
