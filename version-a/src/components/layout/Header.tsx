@@ -8,6 +8,7 @@ import { SearchInput } from "../ui/SearchInput";
 import { Logo } from "./Logo";
 import { UserIcon } from "../ui/icons";
 import { CartButton } from "../cart/CartButton";
+import { MobileMenu } from "./MobileMenu";
 
 export default function Header() {
   const { query, setQuery } = useCatalog();
@@ -73,7 +74,7 @@ export default function Header() {
             Accedi
           </button>
           <CartButton />
-          {/* <MobileMenu /> */}
+          <MobileMenu />
         </div>
       </div>
 
