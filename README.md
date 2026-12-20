@@ -11,7 +11,7 @@ Referencia visual: [giuntipsy.com/it-it](https://giuntipsy.com/it-it)
 | Carpeta                     | Stack                                                           | Estado    | Documentación                   |
 | --------------------------- | --------------------------------------------------------------- | --------- | ------------------------------- |
 | [`version-a/`](./version-a) | Next.js 16 (App Router) · Tailwind CSS 4 · TypeScript (strict)  | Lista     | [README](./version-a/README.md) |
-| `version-b/`                | Laravel 9+ · Blade · Stylus · jQuery · Gulp / Laravel Mix · BEM | Pendiente | —                               |
+| [`version-b/`](./version-b) | Laravel 13 · Blade · Stylus · jQuery · Laravel Mix 6 · BEM      | Lista     | [README](./version-b/README.md) |
 
 Cada versión tiene su propio README con instrucciones de instalación, comandos de desarrollo y build,
 versiones de herramientas, supuestos y mejoras propuestas.
@@ -32,8 +32,18 @@ npm start        # sirve el build
 
 ### Versión B (Laravel)
 
-Todavía no está implementada. Cuando lo esté, sus instrucciones (PHP, Composer, Node y build de assets)
-estarán en `version-b/README.md`.
+Requiere PHP 8.3+, Composer 2.x, Node.js 24.x y npm 12.x. No necesita base de datos.
+
+```bash
+cd version-b
+composer install
+npm install
+cp .env.example .env
+php artisan key:generate
+npm run dev          # compila Stylus + JS (o: npm run watch)
+php artisan serve    # http://localhost:8000
+npm run build        # build de producción (minificado + versionado)
+```
 
 ## Qué incluye la landing
 
@@ -43,7 +53,9 @@ estarán en `version-b/README.md`.
   por nombre, combinables y 100 % client-side. Grilla de 3 / 2 / 1 columnas (desktop / tablet / mobile).
 - **Cards** con imagen, badge de formato, autor o docente, edad de aplicación o fecha de inicio, precio original
   tachado y precio con descuento en formato italiano (`1.250,00 €`).
-- **Formulario de contacto** con validación client-side, errores visibles y estado de éxito (sin backend).
+- **Ficha rápida** (_Scopri di più_) en un `<dialog>` nativo y **carrito** lateral persistido en `localStorage`.
+- **Formulario de contacto** con validación client-side, errores visibles y estado de éxito (sin backend en la
+  Versión A; en la Versión B un endpoint mínimo vuelve a validar en el servidor, sin guardar nada).
 - **Footer** con logo, enlaces, redes sociales y copyright.
 - **Accesibilidad** según WCAG 2.1 AA: contraste, navegación completa con teclado, foco visible y textos alternativos.
 
@@ -61,7 +73,7 @@ estarán en `version-b/README.md`.
 ```
 .
 ├── version-a/   # Next.js + Tailwind CSS + TypeScript
-├── version-b/   # Laravel + Blade + Stylus + jQuery (pendiente)
+├── version-b/   # Laravel + Blade + Stylus + jQuery + Laravel Mix
 └── README.md
 ```
 
@@ -70,6 +82,6 @@ estarán en `version-b/README.md`.
 - Todos los productos, autores, docentes, precios y datos de contacto son ficticios; no se usan nombres de tests
   reales ni material protegido. Las imágenes son de Unsplash.
 - Los precios incluyen IVA.
-- _Accedi_ y el checkout son solo visuales; el formulario simula el envío.
+- _Accedi_ y el checkout son solo visuales; el formulario no guarda ni envía datos.
 
 Los supuestos y mejoras de cada implementación están detallados en su propio README.
